@@ -11,6 +11,13 @@ rules:
   must-define-example-schema: info
   path-must-specify-tags: info
 
+  # REST to MCP conversion readiness, warnings only so nobody is blocked
+  openapi-version-oas30x: warn
+  must-declare-security-scheme: warn
+  operation-must-have-description: warn
+  parameter-must-have-description: warn
+  operation-must-define-success-schema: warn
+
   # We do not want to hinder anyone from deploying, therefore we overwrite all default rules from spectral with a severity of error to warning
   operation-operationId-unique: warn
   path-params: warn
